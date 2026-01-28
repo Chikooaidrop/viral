@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrap Content + Video</title>
+
+    <style>
+        /* Reset basic */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        .iframe-wrapper {
+            width: 100%;
+            height: 500px;
+            margin-bottom: 30px;
+            border: 2px solid #ddd;
+        }
+
+        .video-wrapper {
+            width: 100%;
+            text-align: center;
+        }
+
+        video {
+            width: 100%;
+            max-height: 500px;
+            border: 2px solid #000;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Konten + Video Wrap</h1>
+
+    <!-- Konten dari link yang lu kasih -->
+    <div class="iframe-wrapper">
+        <iframe
+            src="https://otieu.com/4/10532248"
+            frameborder="0"
+            width="100%"
+            height="100%"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Video -->
+    <div class="video-wrapper">
+        <video controls preload="metadata">
+            <source src="https://cdn.videy.co/FlAcagn51.mp4" type="video/mp4">
+            Browser lu gak support tag video.
+        </video>
+    </div>
+
+</div>
+
+</body>
+</html>
